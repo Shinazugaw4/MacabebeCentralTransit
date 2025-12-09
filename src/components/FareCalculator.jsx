@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { ROUTES, DISCOUNT_RATE, formatCurrency } from '../utils/helpers';
-import './FareCalculator.css';
+import './fareCalculator.css';
 
 function FareCalculator() {
   const [selectedRouteId, setSelectedRouteId] = useState('');
