@@ -1,0 +1,77 @@
+/* src/components/RouteGridSelector.css */
+
+.route-grid-container {
+    padding: 20px;
+    background-color: #000;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.grid-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+    text-align: left;
+    margin-bottom: 15px;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.destination-grid {
+    display: flex;
+    border-top: 2px solid #fff;
+    border-left: 2px solid #fff;
+}
+
+.grid-column {
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    flex-grow: 1;
+}
+
+.left-column {
+    border-right: 2px solid #fff;
+}
+
+.grid-item {
+    padding: 15px 10px;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    border-bottom: 2px solid #fff;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.right-column .grid-item {
+    border-right: none;
+}
+
+.grid-item .main-text {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.grid-item .sub-text {
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.grid-item:hover {
+    background-color: #333;
+}
+
+.grid-item.selected {
+    background-color: #008080;
+    color: #fff;
+    font-weight: bold;
+    border-bottom: 2px solid #008080;
+}
+
+.grid-item.selected:hover {
+    background-color: #00a0a0;
+}

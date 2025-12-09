@@ -1,0 +1,189 @@
+/* src/components/FareCalculator.css */
+
+.fare-calculator {
+    /* Main container styling, similar to the white box */
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.fare-calculator h2 {
+    font-size: 1.8rem;
+    color: #008080; /* Teal/cyan color for the title */
+    margin-bottom: 5px;
+}
+
+.fare-calculator h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+    color: #333;
+}
+
+.discount-info {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* --- Form and Input Styling --- */
+
+.fare-calculator form {
+    text-align: left;
+}
+
+.fare-calculator label {
+    display: block;
+    font-size: 0.9rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+.fare-calculator select,
+.fare-calculator input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    /* Dark background for inputs, matching the image */
+    background-color: #444444;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.fare-calculator input[type="number"]::placeholder {
+    color: #aaa;
+}
+
+/* --- Button Styling --- */
+
+.fare-calculator button {
+    width: 100%;
+    padding: 12px;
+    background-color: #c0e0e0; /* Light teal/mint color */
+    color: #006666; /* Darker teal text */
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.2s;
+}
+
+.fare-calculator button:hover:not(:disabled) {
+    background-color: #aae0e0;
+}
+
+.fare-calculator button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+/* --- Error and Results Styling --- */
+
+.error-message {
+    padding: 10px;
+    background-color: #fdd;
+    color: #d00;
+    border: 1px solid #f99;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.fare-breakdown {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    text-align: left;
+}
+
+.fare-breakdown p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.total-fare {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #ccc;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+}
+
+.total-fare span {
+    font-weight: bold;
+    color: #008080;
+}
+
+/* --- Ticket/Change Summary Styling --- */
+
+.payment-form {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.ticket-summary {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid #008080; /* Strong border for the final summary */
+    border-radius: 8px;
+    background-color: #e0f0f0; /* Very light teal background */
+    text-align: left;
+}
+
+.ticket-summary h3 {
+    text-align: center;
+    color: #006666;
+    border-bottom: 1px dashed #008080;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+.change {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #008080;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.change span {
+    color: #d00; /* Red for change */
+}
+
+.thanks {
+    text-align: center;
+    font-style: italic;
+    margin-top: 15px;
+    color: #008080;
+}
+
+.reset-button {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+}
+
+.reset-button:hover {
+    background-color: #e0e0e0;
+}
