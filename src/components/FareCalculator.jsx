@@ -103,6 +103,8 @@ function FareCalculator() {
       <div className="fare-calculator passenger-screen">
         <h2>Add Passenger (Different Route)</h2>
 
+        {error && <div className="error-message">❌ {error}</div>}
+
         <label>
           Select Route:
           <select
@@ -153,15 +155,35 @@ function FareCalculator() {
 
         <button
           onClick={() => {
+            // ----------------- VALIDATION -----------------
+            if (!newPassenger.routeId) {
+              setError('Please select a route for the passenger.');
+              return;
+            }
+            if (newPassenger.totalPassengers <= 0) {
+              setError('Total passengers must be greater than zero.');
+              return;
+            }
+            if (newPassenger.discountedPassengers > newPassenger.totalPassengers) {
+              setError('Discounted passengers cannot exceed total passengers.');
+              return;
+            }
+            // Clear error
+            setError('');
+
+            // Add passenger
             setExtraPassengers(prev => [
               ...prev,
               { id: prev.length + 1, ...newPassenger }
             ]);
+
+            // Reset newPassenger form
             setNewPassenger({
               routeId: '',
               totalPassengers: 1,
               discountedPassengers: 0
             });
+
             setIsAddingPassenger(false);
           }}
         >
